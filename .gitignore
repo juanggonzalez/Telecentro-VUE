@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.useros
+*.userprefs
+[Bb]in/
+[Dd]ebug/
+[Oo]bj/
+[Rr]elease/
+*.pdb
+*.log
+*.bak
+*.lock.json
+*.cache
+*.temp
+[Tt]emp/
+[Ww]eb.config.user
+[Ww]eb.config.transform
+packages/
+# Visual Studio 2017+
+.vs/
